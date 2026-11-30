@@ -1,0 +1,23 @@
+{
+  "name": "55pbx-mcp",
+  "version": "1.0.0",
+  "description": "MCP server para a plataforma de telefonia 55PBX (relatórios, discadora, discagem, SMS, WhatsApp e webhook realtime)",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "55pbx-mcp": "index.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "start:http": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^4.22.3",
+    "zod": "^3.25.76"
+  }
+}
